@@ -1,0 +1,1 @@
+Welcome to the wiki of the first food you can download onwien i wam eetin a cheezbarger i cwnt tupe
